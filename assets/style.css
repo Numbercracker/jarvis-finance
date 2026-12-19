@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 75% 16%,#21174480,transparent 36%),#090B14;color:#F1F5F9;font:16px/1.65 system-ui,sans-serif}
+header{border-bottom:1px solid #28283c}
+header div,main,footer{width:min(1120px,90%);margin:auto}
+header div,nav,footer,.brand,.hero{display:flex;align-items:center;gap:24px}
+header div,.hero{justify-content:space-between}
+header div,footer{padding:22px 0}
+a{color:#A78BFA;text-underline-offset:4px}
+nav a,footer a,.brand,.button{text-decoration:none;color:#c2c9dc;font-size:14px}
+a:hover,[aria-current]{color:white;text-decoration:underline}
+.brand{font-size:21px;font-weight:700;gap:10px;color:white}
+.hero{padding:72px 0}
+.hero div{max-width:560px}
+.hero svg{width:41%;filter:drop-shadow(0 0 12px #8B5CF666)}
+small{font:600 13px/1.6 monospace;letter-spacing:.11em;text-transform:uppercase;color:#A78BFA}
+h1,h2,h3{line-height:1.12;letter-spacing:-.035em;margin:12px 0}
+h1{font-size:clamp(34px,5vw,62px)}
+.hero h1{font-size:clamp(52px,7vw,98px);line-height:.98;margin:24px 0}
+h1 span{display:block;color:#A78BFA}
+h2{font-size:36px;margin-bottom:28px}
+h3{font-size:21px}
+p,footer{color:#94A3B8}
+.lead{font-size:clamp(19px,2vw,26px);color:white;margin:0}
+.button{display:inline-block;background:#A78BFA;color:#090B14;padding:12px 20px;border-radius:9px;font-weight:700;margin-top:12px}
+.button:hover{color:#090B14;background:#c4b5fd}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+article{background:#141827;border:1px solid #302c49;border-radius:16px;padding:26px}
+article p{margin:0}
+.doc{max-width:820px;margin:52px auto;padding:clamp(20px,5vw,60px);overflow-wrap:anywhere}
+.doc h2{font-size:23px;margin:36px 0 12px}
+.doc p{color:#bfcbdf}
+footer{border-top:1px solid #28283c;margin-top:62px;flex-wrap:wrap;font-size:14px}
+footer span{margin-right:auto}
+@media(max-width:760px){
+header div,.hero{flex-direction:column;gap:16px}
+nav{gap:14px}
+nav a{font-size:13px}
+.hero{padding:44px 0;text-align:center}
+.hero svg{width:min(68%,280px)}
+footer span{width:100%}
+}
