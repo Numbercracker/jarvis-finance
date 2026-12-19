@@ -24,7 +24,7 @@ Im [Control Panel](https://enablebanking.com/docs/api/control-panel/) nur nach g
 
 callback.html ist nur eine Demo. Bei einer echten Weiterleitung erhielte GitHub die Query bereits vor Ausführung des Skripts. Die Seite validiert keinen state und erstellt keine Sitzung.
 
-Für den lokalen Python-Client zuerst im Sandbox-Modus prüfen, ob der Anbieter eine Loopback-Adresse wie `http://127.0.0.1:8765/callback` akzeptiert. Diese Adresse ist ein unbestätigter Testkandidat. Production-Freigabe separat klären. Bei Ablehnung keine echten Codes über Pages leiten. Stattdessen einen vom Anbieter akzeptierten privaten HTTPS-Endpunkt mit vertrauenswürdigem Zertifikat verwenden.
+Für den lokalen Python-Client zuerst im Sandbox-Modus prüfen, ob der Anbieter eine Loopback-Adresse wie `https://localhost:8765/callback` akzeptiert. Diese Adresse ist ein unbestätigter Testkandidat. Voraussetzung ist ein vom Browser akzeptiertes TLS-Zertifikat für localhost. Bei Zertifikatswarnungen abbrechen. Production-Freigabe separat klären. Bei Ablehnung keine echten Codes über Pages leiten. Stattdessen einen vom Anbieter akzeptierten privaten HTTPS-Endpunkt mit vertrauenswürdigem Zertifikat verwenden.
 
 Browser und Listener auf demselben Gerät betreiben. Listener nur am Loopback-Interface starten, Host und Pfad prüfen, Zugriffsprotokolle deaktivieren. Exakt registrierte redirect_url und zufälligen einmaligen state bei POST /auth senden. Bei Fehler, Timeout oder abweichendem state abbrechen. Code einmalig im lokalen Client über POST /sessions einlösen. Ohne Query auf eine neutrale lokale Seite umleiten, Cache deaktivieren und Listener beenden. Erst nach geprüfter API-Antwort einen Erfolg melden.
 
